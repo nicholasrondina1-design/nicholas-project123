@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seasonal Fruit & Veggie Guide</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f0f0;
+            margin: 0;
+            padding: 0;
+        }
+        .container {
+            max-width: 400px;
+            margin: auto;
+            background-color: #d4e9b5;
+            padding: 20px;
+        }
+        .search-bar {
+            width: 100%;
+            padding: 12px 15px;
+            border: none;
+            border-radius: 5px;
+            background-color: #f2e8cf;
+            font-size: 16px;
+            margin-bottom: 15px;
+            box-sizing: border-box;
+        }
+        .nav-buttons {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+        .nav-btn {
+            background-color: #f2e8cf;
+            border: none;
+            padding: 8px 12px;
+            border-radius: 5px;
+            font-size: 14px;
+            cursor: pointer;
+            text-decoration: none;
+            color: black;
+            display: inline-block;
+        }
+        h2 {
+            font-size: 22px;
+            margin-bottom: 15px;
+        }
+        .banner-img {
+            width: 100%;
+            border-radius: 5px;
+            margin-bottom: 20px;
+        }
+        .section-title {
+            display: flex;
+            align-items: center;
+            font-size: 18px;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 15px;
+            margin-bottom: 20px;
+        }
+        .product-card img {
+            width: 100%;
+            border-radius: 5px;
+        }
+        .product-name {
+            font-weight: bold;
+            margin: 5px 0;
+        }
+        .product-price {
+            color: #333;
+        }
+        .pagination {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-top: 20px;
+        }
+        .content-section {
+            display: none;
+            margin-top: 20px;
+            padding: 15px;
+            background-color: #f2e8cf;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <input type="text" class="search-bar" placeholder="Search">
+        <div class="nav-buttons">
+            <a class="nav-btn" onclick="showSection('me-section')">♡ ME</a>
+            <a class="nav-btn" onclick="showSection('contact-section')">📞 Contact Me</a>
+            <a class="nav-btn" onclick="showSection('project-section')">👤 My Project</a>
+            <a class="nav-btn">📄 0</a>
+        </div>
+
+        <h2>Seasonal Fruit and Vegetable Guide</h2>
+        <img src="download (3).jfif" alt="Fruits and Veggies" class="banner-img">
+
+        <div class="section-title">
+            <span>></span>
+            <span>Product Selection</span>
+        </div>
+
+        <div class="products-grid">
+            <div class="product-card">
+                <img src="download (1).jfif" alt="Fruits">
+            </div>
+            <div class="product-card">
+                <img src="download (5).jfif" alt="Vegetables">
+            </div>
+            <div class="product-card">
+                <img src="download (6).jfif" alt="Fruits">
+            </div>
+            <div class="product-card">
+                <img src="images.webp" alt="Radish">
+                <p>Brand</p>
+                <p class="product-name">Radish</p>
+                <p class="product-price">$1.49</p>
+            </div>
+            <div class="product-card">
+                <img src="images (1).jfif" alt="Mushroom">
+                <p>Brand</p>
+                <p class="product-name">Mushroom</p>
+                <p class="product-price">$1.31</p>
+            </div>
+            <div class="product-card">
+                <img src="download (4).jfif" alt="Rainier">
+                <p>Brand</p>
+                <p class="product-name">Rainier</p>
+                <p class="product-price">21.2</p>
+            </div>
+        </div>
+        <div class="pagination">
+            <span>1</span>
+            <span>2</span>
+            <span>3</span>
+            <span>4</span>
+            <span>5</span>
+            <span>6</span>
+            <span>></span>
+        </div>
+        <div id="me-section" class="content-section">
+            <h3>Creator of this project</h3>
+            <img src="ff46b2e9-963a-4786-b01d-34e195e7a72a.jfif" alt="Profile Picture" style="width:100px; border-radius:50%;">
+            <p><strong>Name:</strong> Nicholas C Rondina</p>
+            <p><strong>About Me:</strong> I'm a Bachelor of Computer Engineer im still improving my skill to get a job that i like</p>
+            <p><strong>Goals:</strong> is to finished semester and complete a specific project that related to my field of study</p>
+            <p><strong>Traits:</strong> I enjoy collaborating with others and often help with difficult concepts</p>
+            <p><strong>Extracurricular:</strong> In my free time i like to play some computer game that can entertain me i also help in chores to help my parents</p>
+        </div>
+        <div id="contact-section" class="content-section">
+            <h3>CONTACT</h3>
+            <p><strong>EMAIL:</strong> nicholasrondina35@gmail.com</p>
+            <p><strong>PHONE:</strong> 09388727259</p>
+            <p><strong>SOCIAL MEDIA:</strong> nico rondina</p>
+            <p><strong>MESSENGER:</strong> to any one need my help contact me with this number and email</p>
+        </div>
+        <div id="project-section" class="content-section">
+            <h3>My Project</h3>
+            <p>this project help to find or help any one that need a healthy food and can find location that nearest to you create this to because i want every one have food to eat that can afford to there daily routine</p>
+        </div>
+    </div>
+
+    <script>
+        function showSection(sectionId) {
+            const sections = document.querySelectorAll('.content-section');
+            sections.forEach(section => {
+                section.style.display = 'none';
+            });
+            
+            document.getElementById(sectionId).style.display = 'block';
+        }
+    </script>
+</body>
+</html>
